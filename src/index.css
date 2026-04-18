@@ -1,0 +1,19 @@
+:root {
+  --text-color: #e2e8f0;
+  --text-muted: #94a3b8;
+  --border: rgba(148, 163, 184, 0.32);
+  --bg-card: rgba(15, 23, 42, 0.72);
+  --bg-hover: rgba(148, 163, 184, 0.12);
+  --font-sans: "IBM Plex Sans", "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", "Fira Code", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at 20% 0%, #1e293b 0%, #0f172a 55%, #020617 100%);
+  color: var(--text-color);
+}
